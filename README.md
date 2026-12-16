@@ -4,7 +4,7 @@
 
 **A legal document classification and search system: OCR intake, NLP tagging by case type and urgency, full-text search, and a dashboard.**
 
-### [Web demo: try it in the browser](https://fw-global-orpin.vercel.app/demos/docu-scan/index.html)
+### [Live link: try it in the browser](https://fw-global-orpin.vercel.app/demos/docu-scan/index.html)
 
 **Web application**<br/>
 FastAPI · spaCy · Tesseract · Elasticsearch · Vanilla JS · Docker Compose
@@ -23,7 +23,7 @@ FastAPI · spaCy · Tesseract · Elasticsearch · Vanilla JS · Docker Compose
     <td><img src="assets/screenshots/docu-scan-documents.webp" width="460" alt="Document collection cards with case type, urgency, tags and classification confidence bars" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 </div>
 
@@ -80,11 +80,11 @@ Upload, OCR, NLP classification, Elasticsearch indexing, then a versioned `/api/
 
 ## Scope
 
-- The screenshots come from a demo mode: a small stand-in API serves 240 fictional, seeded documents to the unmodified frontend.
-- spaCy, Tesseract and Elasticsearch were not running in the demo, and the full Docker stack could not be started locally. The OCR and NLP code is implemented but was not exercised in these captures.
+- The screenshots come from a sample-data mode: a small stand-in API serves 240 fictional, seeded documents to the unmodified frontend.
+- spaCy, Tesseract and Elasticsearch were not running in this build, and the full Docker stack could not be started locally. The OCR and NLP code is implemented but was not exercised in these captures.
 - Classification is rule-based and statistical, not an LLM or trained model. Transformers and torch appear in the requirements but are not used.
-- Uploads are disabled in the demo, so the upload screen is shown as a static form.
-- The original frontend and backend API contracts do not fully match; the demo bridges this. The visual styling in the screenshots is applied at serve time for the demo.
+- Uploads are disabled in this build, so the upload screen is shown as a static form.
+- The original frontend and backend API contracts do not fully match; the portfolio build bridges this. The visual styling in the screenshots is applied at serve time for this build.
 
 ## Documentation
 

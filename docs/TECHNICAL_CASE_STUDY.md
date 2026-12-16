@@ -42,4 +42,4 @@ Elasticsearch 8.11 indexes documents with tokenized text, entity tags, case type
 
 ## Production Considerations
 
-Demo mode uses pre-seeded fictional data and does not require Tesseract, spaCy models, or Elasticsearch to be running. The repository defines these dependencies as Docker Compose services, but the full stack could not be started locally for this portfolio (no Docker daemon). The `simple_backend.py` fallback server exposes basic Elasticsearch queries on a separate port, useful for debugging or low-overhead searches when NLP pipelines are unavailable.
+Sample-data mode uses pre-seeded fictional data and does not require Tesseract, spaCy models, or Elasticsearch to be running. The repository defines these dependencies as Docker Compose services, but the full stack could not be started locally for this portfolio (no Docker daemon). The `simple_backend.py` fallback server exposes basic Elasticsearch queries on a separate port, useful for debugging or low-overhead searches when NLP pipelines are unavailable.

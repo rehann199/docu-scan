@@ -32,4 +32,4 @@ Docu-Scan is a legal document management system that automates intake and classi
 - **Infrastructure:** Docker Compose orchestration (Elasticsearch, Redis, backend, nginx-served frontend, reverse proxy)
 - **Frontend:** Vanilla JavaScript with Tailwind CSS via CDN; static HTML served by nginx
 
-The demo environment uses pre-seeded fictional data and does not require OCR, NLP or Elasticsearch libraries to be installed locally.
+The local environment uses pre-seeded fictional data and does not require OCR, NLP or Elasticsearch libraries to be installed locally.

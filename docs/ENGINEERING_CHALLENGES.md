@@ -4,19 +4,19 @@
 
 **Problem:** The static frontend expects unwrapped JSON responses (e.g., `{ "documents": [...] }`), while the FastAPI routes wrap responses in a `SuccessResponse` envelope. The fallback `simple_backend.py` uses yet another set of paths and data shapes, so the frontend and backend contracts do not line up out of the box.
 
-**Approach:** For the demo, a small stand-in API server returns the unwrapped shapes the frontend expects, backed by seeded fictional data. In a real deployment the frontend would be updated to handle the envelope, or the contract would be standardized. The lesson: define API contracts explicitly before implementation.
+**Approach:** For the portfolio build, a small stand-in API server returns the unwrapped shapes the frontend expects, backed by seeded fictional data. In a real deployment the frontend would be updated to handle the envelope, or the contract would be standardized. The lesson: define API contracts explicitly before implementation.
 
 ## Challenge 2: Chart Rendering in Flex Containers
 
 **Problem:** The dashboard's case-type bar chart collapses to zero height inside a flex-centered container, so the bars render empty.
 
-**Approach:** In the demo, a small CSS rule is injected at serve time to restore the chart layout, leaving the original source tree untouched. The proper fix would be an explicit container height in the source HTML.
+**Approach:** In this build, a small CSS rule is injected at serve time to restore the chart layout, leaving the original source tree untouched. The proper fix would be an explicit container height in the source HTML.
 
 ## Challenge 3: Multi-Format OCR
 
 **Problem:** Documents arrive as scanned PDFs, native PDFs, Word files and images, each needing a different extraction path.
 
-**Approach:** The OCR service combines Tesseract (via pytesseract and pdf2image) for scans and images with PyPDF2 and python-docx for native formats. Its docstring describes error handling and retry logic; this was not exercised in the demo because Tesseract is not running there.
+**Approach:** The OCR service combines Tesseract (via pytesseract and pdf2image) for scans and images with PyPDF2 and python-docx for native formats. Its docstring describes error handling and retry logic; this was not exercised in this build because Tesseract is not running there.
 
 ## Challenge 4: Classification Confidence
 

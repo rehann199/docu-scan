@@ -4,9 +4,9 @@
 
 Docu-Scan is designed for legal documents, which are sensitive by nature. This portfolio contains only fictional data.
 
-- **Authentication:** The backend includes JWT authentication routes (python-jose/passlib, HTTP Bearer). The demo build runs without authentication.
+- **Authentication:** The backend includes JWT authentication routes (python-jose/passlib, HTTP Bearer). The local build runs without authentication.
 - **Logging:** The backend uses Loguru for application logging. The data model includes an optional `user_id` field on an action record. No audit-trail, encryption, or access-control guarantees are claimed here.
-- **Demo data:** All names, clients, documents and case identifiers shown in screenshots are fictional and generated for demonstration. No real personal or client information is included.
+- **Sample data:** All names, clients, documents and case identifiers shown in screenshots are fictional and generated for this portfolio. No real personal or client information is included.
 
 ## Source Code Availability
 

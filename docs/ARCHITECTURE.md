@@ -57,7 +57,7 @@ graph LR
 
 ## Authentication and Security
 
-The backend includes JWT authentication routes (python-jose/passlib, HTTP Bearer scheme). The static frontend itself has no login screen, and the demo runs without authentication.
+The backend includes JWT authentication routes (python-jose/passlib, HTTP Bearer scheme). The static frontend itself has no login screen, and this build runs without authentication.
 
 ## Containerization
 
